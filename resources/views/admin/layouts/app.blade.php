@@ -24,6 +24,11 @@
                         Products
                     </a>
                 </li>
+                <li class="nav-item">
+                    <a href="{{ route('admin.orders') }}" class="nav-link text-white">
+                        Orders
+                    </a>
+                </li>
             </ul>
         </div>
 
